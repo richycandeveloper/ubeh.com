@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Onyekachi | Portfolio</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#4f46e5",
+            dark: "#0f172a",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-dark text-white scroll-smooth">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed w-full bg-dark/90 backdrop-blur z-50">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between p-5">
+    <h1 class="text-2xl font-bold text-primary">David<span class="text-white">.</span></h1>
+
+    <ul class="hidden md:flex space-x-8 text-sm">
+      <li><a href="#about" class="hover:text-primary">About</a></li>
+      <li><a href="#projects" class="hover:text-primary">Projects</a></li>
+      <li><a href="#skills" class="hover:text-primary">Skills</a></li>
+      <li><a href="#contact" class="hover:text-primary">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="min-h-screen flex items-center justify-center text-center px-5 pt-20">
+  <div class="animate-fade">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+      Hi, I'm <span class="text-primary">David Onyekachi</span>
+    </h2>
+    <p class="text-gray-400 max-w-xl mx-auto mb-6">
+      A passionate Web Developer building modern, responsive and user-friendly websites.
+    </p>
+    <a href="#projects" class="bg-primary px-6 py-3 rounded-lg hover:bg-indigo-700 transition">
+      View My Work
+    </a>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="max-w-6xl mx-auto py-20 px-5 reveal">
+  <h2 class="text-3xl font-bold mb-6 text-primary">About Me</h2>
+  <p class="text-gray-300 leading-relaxed">
+    I am David Onyekachi, a creative frontend developer skilled in building
+    professional websites using modern technologies like HTML, Tailwind CSS
+    and JavaScript. I focus on performance, clean design, and great user experience.
+  </p>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="bg-slate-900 py-20 reveal">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="text-3xl font-bold mb-10 text-primary">Projects</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-dark p-6 rounded-xl hover:scale-105 transition">
+        <h3 class="font-semibold text-xl mb-2">Portfolio Website</h3>
+        <p class="text-gray-400 text-sm">A personal portfolio built with Tailwind CSS.</p>
+      </div>
+
+      <div class="bg-dark p-6 rounded-xl hover:scale-105 transition">
+        <h3 class="font-semibold text-xl mb-2">Business Landing Page</h3>
+        <p class="text-gray-400 text-sm">Modern landing page for a startup.</p>
+      </div>
+
+      <div class="bg-dark p-6 rounded-xl hover:scale-105 transition">
+        <h3 class="font-semibold text-xl mb-2">Web App UI</h3>
+        <p class="text-gray-400 text-sm">Responsive UI for a web application.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="max-w-6xl mx-auto py-20 px-5 reveal">
+  <h2 class="text-3xl font-bold mb-10 text-primary">Skills</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-slate-800 p-5 rounded-lg text-center hover:bg-primary transition">HTML</div>
+    <div class="bg-slate-800 p-5 rounded-lg text-center hover:bg-primary transition">Tailwind CSS</div>
+    <div class="bg-slate-800 p-5 rounded-lg text-center hover:bg-primary transition">JavaScript</div>
+    <div class="bg-slate-800 p-5 rounded-lg text-center hover:bg-primary transition">Responsive Design</div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="bg-slate-900 py-20 reveal">
+  <div class="max-w-4xl mx-auto px-5">
+    <h2 class="text-3xl font-bold mb-6 text-primary">Contact Me</h2>
+
+    <form class="grid gap-4">
+      <input type="text" placeholder="Your Name" class="p-3 rounded bg-dark border border-gray-700">
+      <input type="email" placeholder="Your Email" class="p-3 rounded bg-dark border border-gray-700">
+      <textarea rows="5" placeholder="Your Message" class="p-3 rounded bg-dark border border-gray-700"></textarea>
+      <button class="bg-primary py-3 rounded hover:bg-indigo-700 transition">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center py-6 bg-dark border-t border-gray-800">
+  <p class="text-gray-500 text-sm">
+    © 2025 David Onyekachi. All rights reserved.
+  </p>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="script.js"></script>
+</body>
+</html>
